@@ -29,6 +29,8 @@ The repos marked "Documentation" are manuals for extensions we sell, without the
 
 [magento-vulnerability-data](https://github.com/mcsventures/magento-vulnerability-data) lists 436 Magento and Adobe Commerce security holes published since 2015, with the script that builds the list. It's [on Kaggle](https://www.kaggle.com/datasets/mconnectmediahq/magento-and-adobe-commerce-vulnerabilities-2015-2026) too.
 
+[store-crawler-data](https://github.com/mcsventures/store-crawler-data) counts who asked our Magento demo stores and our website for pages over 15 days in December 2026. It covers 11.5 million requests, sorted by bot and by day, with an address check for the big crawlers. [The report](https://www.mconnectmedia.com/insights/who-crawls-an-online-store-ai-era/) explains the numbers.
+
 ## Reporting a bug
 
 Open an issue in that module's repo. Tell us your Magento and PHP versions, what you did, and the error from `var/log` if there is one. Remove customer data before you paste a log.
