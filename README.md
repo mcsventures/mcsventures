@@ -38,4 +38,8 @@ Open an issue in that module's repo. Tell us your Magento and PHP versions, what
 
 If you've found a security hole in one of our modules, please don't open a public issue. Email info@mconnectsolutions.com instead.
 
+## Paid work
+
+The modules are free and stay free. If you want one changed for your store, or a new one built, you can [hire our Magento developers](https://www.mconnectmedia.com/magento-developers-for-hire). Bug reports don't cost anything, please use the issues for those.
+
 Our website is [mconnectmedia.com](https://www.mconnectmedia.com).
